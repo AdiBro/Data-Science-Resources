@@ -61,5 +61,6 @@ part of the excellent [Hands-on Python Tutorial](http://anh.cs.luc.edu/python/ha
 - [CodeSignal](https://codesignal.com)
 - [Exercism](https://exercism.io)
 - [CodingBat](https://codingbat.com/python) - contains Python exercises. For beginners and intermediate-level programmers.
+- [OnlineCompiler.io Python programs](https://onlinecompiler.io/python-programs) - 34 programs to write in the browser, checked by hidden tests. For beginners.
 - [LeetCode](https://leetcode.com/)
 - [Project Euler](https://projecteuler.net) - a website dedicated to **a lot** of computational problems intended to be solved with computer programs.

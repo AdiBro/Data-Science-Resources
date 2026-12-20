@@ -11,7 +11,8 @@
 -   [PostgreSQL Tutorials](https://w3resource.com/PostgreSQL/tutorial.php)
 -   [SQLite Tutorials](https://www.w3resource.com/sqlite/)
 -   [SQL Tutorial - Tutorials Point](https://www.tutorialspoint.com/sql/)
-
+- [SQL.sb](https://sql.sb/en/) - Free practical SQL guides with interactive examples.
+- 
 ### Videos
 
 -   ["Learn Basic SQL in 10 Minutes"](https://www.youtube.com/watch?v=bEtnYWuo2Bw) - "This video uses a visual approach to teach the basic SQL commands."
